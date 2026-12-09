@@ -1,0 +1,9 @@
+LINUX SYSTEM PROFILE AND COMMAND OUTPUTS
+
+Date:
+Username:
+Current Directory:
+Linux Kernel:
+Files and Folders:
+Disk Usage:
+Memory Information:
